@@ -62,3 +62,7 @@ in
 ```
 
 Follow the service log with `journalctl --user -fu sway-auto-vrr.service`.
+
+## License
+
+[WTFPL version 2](LICENSE).

@@ -5,6 +5,7 @@ edition = "2024"
 description = "Enable variable refresh rate on a Sway output while fullscreen"
 repository = "https://github.com/p4block/sway-auto-vrr"
 readme = "README.md"
+license = "WTFPL"
 
 [dependencies]
 serde_json = "1"
